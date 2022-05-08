@@ -47,13 +47,5 @@ pasta kutte tacos kuttara umai wa
   
 ― BrainPotatoの実行環境を改変しても大丈夫ですか?  
 公開してないローカルな環境ではもちろん問題ないです。  
-公開する場合でも、**このレポジトリにはMITライセンスを適用している**ので、僕のプログラムの派生物やそのものを公開する場合に  
-```
-Copyright (c) 2022 PotatoTimeKun
-Released under the MIT license
-https://github.com/PotatoTimeKun/programming/blob/main/LICENSE.md
-```
-という文章をREADMEといったファイルなどで書いていただければ、どんな用途にでも使用可能です。  
-再配布したものや派生物に関して僕は一切の責任を負いません。  
-ちなみに、プログラムには著作権が発生しますが、プログラミング言語には著作権は発生しないので、似たような言語を独自で開発する分には記載は必要ないです。  
+公開する場合でも、[home](https://github.com/PotatoTimeKun/programming/wiki)にある通りです。  
 なのでどんどん使っていっていいですよ、命令の文字をカスタマイズして遊んでみたりするのも面白いかもです。  
